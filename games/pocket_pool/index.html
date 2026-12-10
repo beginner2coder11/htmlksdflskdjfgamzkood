@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Pocket Pool</title>
+  <meta name="description" content="Free pool puzzle game: clear the table before your shots run out. Real ball physics, bank shots and combos, 9-ball rules on Hard. A new Daily table every day, a 150-level Journey and endless tables. Plays offline.">
+  <meta name="theme-color" content="#1f7a4d">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-at="title">
+  <!-- play screen -->
+  <main class="play" id="play">
+    <header class="bar">
+      <button class="round" id="p-back" aria-label="Home">‹</button>
+      <div class="bar-title"><b id="p-title">Pocket Pool</b><small id="p-sub">Table</small></div>
+      <button class="round" id="p-pause" aria-label="Pause"><i class="ic-pause"></i></button>
+    </header>
+    <div class="board">
+      <div class="sb-main"><b id="sb-shots">9</b><small id="sb-par">shots left · par 5</small></div>
+      <div class="sb-need" id="sb-need">Clear 5 balls</div>
+      <div class="sb-balls" id="sb-balls"></div>
+    </div>
+    <div class="table-wrap" id="table-wrap"><canvas id="table"></canvas></div>
+    <div class="tip" id="tip" hidden></div>
+    <div class="power" id="power"><i id="pw-fill"></i><b id="pw-mark" hidden></b><span id="pw-text">Drag here → for power, let go to shoot</span></div>
+    <div class="controls">
+      <button class="tool" id="t-hint"><i class="ti">💡</i><small>Hint</small><em id="t-hint-b">3</em></button>
+      <button class="tool" id="t-left" aria-label="Aim left"><i class="ti">↺</i><small>Fine</small></button>
+      <button class="tool" id="t-right" aria-label="Aim right"><i class="ti">↻</i><small>Fine</small></button>
+      <button class="tool" id="t-undo"><i class="ti">↩️</i><small>Undo</small><em id="t-undo-b">1</em></button>
+    </div>
+  </main>
+
+  <!-- title screen -->
+  <section class="title" id="title">
+    <div class="t-top">
+      <div class="coins"><i class="coin"></i><b data-coins>0</b></div>
+      <div class="t-right"><button class="round" id="t-gift" aria-label="Daily gift">🎁<em class="dot" id="b-gift" hidden></em></button><button class="round" id="t-set" aria-label="Settings">⚙️</button></div>
+    </div>
+    <div class="logo-wrap">
+      <div class="logo-pool" aria-hidden="true"><i class="b b1"><b>1</b></i><i class="b b8"><b>8</b></i><i class="b b9"><b>9</b></i><i class="cueb"></i></div>
+      <h1 class="logo"><span>POCKET</span><span>POOL</span></h1>
+      <p class="tag" id="tagline"></p>
+    </div>
+    <div class="t-bottom">
+      <button class="daily-card" id="t-daily">
+        <span class="dc-cal"><small id="dc-mon">NOV</small><b id="dc-day">19</b></span>
+        <span class="dc-txt"><b>Daily Table</b><small id="dc-sub">tap to play</small></span>
+        <span class="dc-streak" id="dc-streak">🔥 0</span>
+      </button>
+      <button class="btn big" id="t-continue" hidden>Continue<small id="t-cont-sub"></small></button>
+      <button class="btn big green" id="t-new">New Game</button>
+      <div class="row4"><button class="btn small" id="t-journey">Journey</button><button class="btn small" id="t-cal">Calendar</button><button class="btn small" id="t-shop">Tables</button><button class="btn small" id="t-stats">Stats</button></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="wrap" id="wrap" hidden><div class="sheet" id="sheet"></div></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/skin.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ads.js"></script>
+    <script src="js/racks.js"></script>
+  <script src="js/pool.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

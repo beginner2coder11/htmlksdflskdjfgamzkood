@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Clock Master</title>
+  <meta name="description" content="Free telling-the-time game for kids: read a friendly clock, drag the hands to show a time, and match digital times to clock faces. O&#39;clock, half past, quarters and five-minute times, read aloud. Plays offline.">
+  <meta name="theme-color" content="#fff3e6">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-at="title">
+  <!-- play screen -->
+  <main class="play" id="play">
+    <header class="bar">
+      <button class="round" id="p-back" aria-label="Home">‹</button>
+      <div class="bar-title"><b id="p-title">Clock Master</b><small id="p-sub">Practice</small></div>
+      <button class="round" id="p-pause" aria-label="Pause"><i class="ic-pause"></i></button>
+    </header>
+    <div class="board-wrap"><canvas id="board"></canvas></div>
+    <div class="qbox"><div class="q" id="q"></div><div class="ans" id="ans"></div></div>
+    <div class="tip" id="tip" hidden></div>
+  </main>
+
+  <!-- title screen -->
+  <section class="title" id="title">
+    <div class="t-top">
+      <div class="coins"><i class="coin"></i><b data-coins>0</b></div>
+      <div class="t-right"><button class="round" id="t-gift" aria-label="Daily gift">🎁<em class="dot" id="b-gift" hidden></em></button><button class="round" id="t-set" aria-label="Settings">⚙️</button></div>
+    </div>
+    <div class="logo-wrap">
+      <canvas class="logo-ss" id="logo-ss" width="360" height="200" aria-hidden="true" style="height:110px;width:198px"></canvas>
+      <h1 class="logo"><span>CLOCK</span><span>MASTER</span></h1>
+      <p class="tag" id="tagline"></p>
+    </div>
+    <div class="t-bottom">
+      <button class="daily-card" id="t-daily">
+        <span class="dc-cal"><small id="dc-mon">NOV</small><b id="dc-day">19</b></span>
+        <span class="dc-txt"><b>Daily Clock</b><small id="dc-sub">tap to play</small></span>
+        <span class="dc-streak" id="dc-streak">🔥 0</span>
+      </button>
+      <button class="btn big" id="t-continue" hidden>Continue<small id="t-cont-sub"></small></button>
+      <button class="btn big green" id="t-new">Practice</button>
+      <div class="row4"><button class="btn small" id="t-journey">Journey</button><button class="btn small" id="t-cal">Calendar</button><button class="btn small" id="t-shop">Clocks</button><button class="btn small" id="t-stats">Stats</button></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="wrap" id="wrap" hidden><div class="sheet" id="sheet"></div></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/skin.js"></script>
+  <script src="js/phrases.js"></script>
+  <script src="js/voice.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/clock.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

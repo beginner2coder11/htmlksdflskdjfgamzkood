@@ -1,0 +1,5 @@
+<!DOCTYPE html><html><body style="margin:0;background:#fff8ef;font:12px system-ui"><canvas id="c"></canvas>
+<script src="../js/pictures.js"></script><script>
+const ids=Pictures.ids, cols=8, s=120, cv=document.getElementById('c'); cv.width=cols*s; cv.height=Math.ceil(ids.length/cols)*(s+16);
+const x=cv.getContext('2d'); ids.forEach((id,i)=>{const cx=(i%cols)*s+s/2, cy=Math.floor(i/cols)*(s+16)+s/2; Pictures.draw(x,id,cx,cy,s*0.8); x.fillStyle='#2a2440'; x.textAlign='center'; x.fillText(id,cx,cy+s/2+8);});
+</script></body></html>

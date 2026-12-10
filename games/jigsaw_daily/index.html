@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Jigsaw Daily</title>
+  <meta name="description" content="Free jigsaw puzzle game: a new picture to piece together every day. Real jigsaw-shaped pieces, an edges filter, peek and hints. A 150-level Journey and endless puzzles drawn in code. Plays offline.">
+  <meta name="theme-color" content="#fff3e6">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-at="title">
+  <!-- play screen -->
+  <main class="play" id="play">
+    <header class="bar">
+      <button class="round" id="p-back" aria-label="Home">‹</button>
+      <div class="bar-title"><b id="p-title">Jigsaw Daily</b><small id="p-sub">New game</small></div>
+      <button class="round" id="p-pause" aria-label="Pause"><i class="ic-pause"></i></button>
+    </header>
+    <div class="info">
+      <span class="chip" id="i-diff">12 pieces</span>
+      <span class="count" id="i-prog">0 / 12</span>
+      <span class="timer" id="i-time">0:00</span>
+    </div>
+    <div class="table-wrap" id="board-wrap"><canvas id="board"></canvas></div>
+    <div class="tip" id="tip" hidden></div>
+    <div class="tools">
+      <button class="tool" id="t-edges"><i class="ti">🧩</i><small>Edges</small></button>
+      <button class="tool" id="t-peek"><i class="ti">👁️</i><small>Hold to peek</small></button>
+      <button class="tool" id="t-hint"><i class="ti">💡</i><small>Hint</small><em id="t-hint-b">3</em></button>
+    </div>
+  </main>
+
+  <!-- title screen -->
+  <section class="title" id="title">
+    <div class="t-top">
+      <div class="coins"><i class="coin"></i><b data-coins>0</b></div>
+      <div class="t-right"><button class="round" id="t-gift" aria-label="Daily gift">🎁<em class="dot" id="b-gift" hidden></em></button><button class="round" id="t-set" aria-label="Settings">⚙️</button></div>
+    </div>
+    <div class="logo-wrap">
+      <div class="logo-jig" aria-hidden="true"><i class="p1"></i><i class="p2"></i><i class="p3"></i><i class="p4"></i></div>
+      <h1 class="logo"><span>JIGSAW</span><span>DAILY</span></h1>
+      <p class="tag" id="tagline"></p>
+    </div>
+    <div class="t-bottom">
+      <button class="daily-card" id="t-daily">
+        <span class="dc-cal"><small id="dc-mon">NOV</small><b id="dc-day">19</b></span>
+        <span class="dc-txt"><b>Daily Jigsaw</b><small id="dc-sub">tap to play</small></span>
+        <span class="dc-streak" id="dc-streak">🔥 0</span>
+      </button>
+      <button class="btn big" id="t-continue" hidden>Continue<small id="t-cont-sub"></small></button>
+      <button class="btn big green" id="t-new">New Game</button>
+      <div class="row4"><button class="btn small" id="t-journey">Journey</button><button class="btn small" id="t-cal">Calendar</button><button class="btn small" id="t-shop">Tables</button><button class="btn small" id="t-stats">Stats</button></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="wrap" id="wrap" hidden><div class="sheet" id="sheet"></div></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/skin.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ads.js"></script>
+    <script src="js/pictures.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

@@ -1,0 +1,20 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><title>ABC Trace: all strokes</title>
+<style>body{margin:0;background:#fff;font:12px system-ui}canvas{display:block}</style></head><body>
+<!-- Every letter and number as the game teaches it: stroke 1 green, 2 blue, 3 orange, 4 purple; a dot marks where each stroke starts and the arrow shows its direction. -->
+<canvas id="c"></canvas>
+<script src="../js/letters.js"></script>
+<script>
+const all=[...Letters.UPPER,...Letters.LOWER,...Letters.NUM], per=13, cw=96, ch=130, k=0.62, c=document.getElementById('c'), x=c.getContext('2d');
+c.width=per*cw; c.height=Math.ceil(all.length/per)*ch;
+const col=['#20b060','#2a6fe0','#ff7a20','#9b3bd6'];
+all.forEach((g,i)=>{const G=Letters.get(g), ox=(i%per)*cw+cw/2, oy=Math.floor(i/per)*ch+14, T=(p)=>[ox+(p[0]-G.cx)*k, oy+p[1]*k];
+ x.strokeStyle='#cde'; x.lineWidth=1; [0,50,100,140].forEach(y=>{x.beginPath();x.moveTo(ox-44,oy+y*k);x.lineTo(ox+44,oy+y*k);x.stroke();});
+ G.strokes.forEach((s,j)=>{x.strokeStyle=x.fillStyle=col[j%4]; x.lineWidth=4; x.lineCap=x.lineJoin='round';
+  if(s.dot){const [a,b]=T(s.dot);x.beginPath();x.arc(a,b,4,0,7);x.fill();return;}
+  x.beginPath(); s.pts.forEach((p,n)=>{const [a,b]=T(p); n?x.lineTo(a,b):x.moveTo(a,b);}); x.stroke();
+  const [a,b]=T(s.pts[0]); x.beginPath(); x.arc(a,b,5,0,7); x.fill();
+  const m=Math.floor(s.pts.length*0.55), [p1,q1]=T(s.pts[m-1]), [p2,q2]=T(s.pts[Math.min(s.pts.length-1,m+1)]), an=Math.atan2(q2-q1,p2-p1);
+  x.beginPath(); x.moveTo(p2+Math.cos(an)*6,q2+Math.sin(an)*6); x.lineTo(p2+Math.cos(an+2.5)*8,q2+Math.sin(an+2.5)*8); x.lineTo(p2+Math.cos(an-2.5)*8,q2+Math.sin(an-2.5)*8); x.fill();
+ });
+});
+</script></body></html>

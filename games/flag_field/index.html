@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+  <title>Flag Field</title>
+  <meta name="description" content="Free mine-sweeping logic puzzle where every board can be solved without guessing. Easy, Medium and Hard boards, a new Daily board every day, a 150-level Journey, undo and hints. Plays offline.">
+  <meta name="theme-color" content="#4f9a3c">
+  <meta name="mobile-web-app-capable" content="yes">
+  <link rel="icon" href="assets/icon.png">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body data-at="title">
+  <!-- play screen -->
+  <main class="play" id="play">
+    <header class="bar">
+      <button class="round" id="p-back" aria-label="Home">‹</button>
+      <div class="bar-title"><b id="p-title">Flag Field</b><small id="p-sub">New game</small></div>
+      <button class="round" id="p-pause" aria-label="Pause"><i class="ic-pause"></i></button>
+    </header>
+    <div class="info">
+      <span class="chip" id="i-diff">8×10</span>
+      <span id="i-prog">💣 10</span>
+      <span class="timer" id="i-time">0:00</span>
+    </div>
+    <div class="table-wrap" id="table-wrap"><canvas id="table"></canvas></div>
+    <div class="tip" id="tip" hidden></div>
+    <div class="tools">
+      <button class="tool" id="t-undo"><i class="ti">↩️</i><small>Undo</small></button>
+      <button class="tool" id="t-flag"><i class="ti">⛏️</i><small>Dig</small></button>
+      <button class="tool" id="t-hint"><i class="ti">💡</i><small>Hint</small><em id="t-hint-b">3</em></button>
+    </div>
+  </main>
+
+  <!-- title screen -->
+  <section class="title" id="title">
+    <div class="t-top">
+      <div class="coins"><i class="coin"></i><b data-coins>0</b></div>
+      <div class="t-right"><button class="round" id="t-gift" aria-label="Daily gift">🎁<em class="dot" id="b-gift" hidden></em></button><button class="round" id="t-set" aria-label="Settings">⚙️</button></div>
+    </div>
+    <div class="logo-wrap">
+      <div class="logo-field" aria-hidden="true"><i class="o n1">1</i><i class="o n2">2</i><i class="h">🚩</i><i class="o"></i><i class="o n1">1</i><i class="h"></i><i class="o n1">1</i><i class="o n3">3</i><i class="h">🚩</i></div>
+      <h1 class="logo"><span>FLAG</span><span>FIELD</span></h1>
+      <p class="tag" id="tagline"></p>
+    </div>
+    <div class="t-bottom">
+      <button class="daily-card" id="t-daily">
+        <span class="dc-cal"><small id="dc-mon">NOV</small><b id="dc-day">19</b></span>
+        <span class="dc-txt"><b>Daily Field</b><small id="dc-sub">tap to play</small></span>
+        <span class="dc-streak" id="dc-streak">🔥 0</span>
+      </button>
+      <button class="btn big" id="t-continue" hidden>Continue<small id="t-cont-sub"></small></button>
+      <button class="btn big green" id="t-new">New Game</button>
+      <div class="row4"><button class="btn small" id="t-journey">Journey</button><button class="btn small" id="t-cal">Calendar</button><button class="btn small" id="t-shop">Themes</button><button class="btn small" id="t-stats">Stats</button></div>
+    </div>
+  </section>
+
+  <div class="toast" id="toast" hidden></div>
+  <div class="wrap" id="wrap" hidden><div class="sheet" id="sheet"></div></div>
+
+  <script src="js/config.js"></script>
+  <script src="js/skin.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/ads.js"></script>
+  <script src="js/field.js"></script>
+  <script src="js/game.js"></script>
+  <script src="js/ui.js"></script>
+</body>
+</html>

@@ -18,6 +18,11 @@ const GAME_COLOR = { galaxy_strike: "#3fd8ff", merge_fruits: "#ff5f8f", block_pu
   doodle_bridge: "#ff7a5c", breezy_isle: "#3fc8c0", prism_hop: "#9b6bff",
   bolt_jam: "#ff8a3d", lot_escape: "#2fb4ff", hex_stacks: "#ff5fa2", tile_trio: "#2fc49a", pin_rescue: "#ffc93d", crowd_rush: "#3d8bff",
   sinkhole: "#7b5cff", penalty_pro: "#2fc46e", sudoku_daily: "#4b6bff", color_number: "#8b5cf6", slice_rush: "#ff7a2e",
+  // games5 (2026-12-10)
+  five_letters: "#2fbf71", flag_field: "#4f9a3c", jigsaw_daily: "#ff7a45", logic_grid: "#7a5cff", mahjong_bloom: "#ff8fb1", mini_crossword:
+  "#3d8bff", pocket_pool: "#1f8a5b", spot_difference: "#ff5468", super_over: "#2f8fff", word_search_garden: "#ff7ab6", abc_trace: "#ff7a45",
+  number_garden: "#2fbf71", shape_sorter: "#3d8bff", phonics_words: "#ff5468", math_race: "#ffb020", memory_match: "#9b5de5", clock_master:
+  "#e0344a", money_shop: "#2fb4a0", world_explorer: "#3d8bff", spelling_bee: "#ffb020",
   // pack 2 (htmltoapk.com/html-games/)
   putt_park: "#6fae5c", moon_hopper: "#39ff88", mole_patrol: "#7cc35c", pixel_peak: "#8bac0f", flow_works: "#2f7de1",
   rink_rally: "#e8862a", crate_escape: "#d6453a", pixel_logic: "#ff4f9a", hoop_swish: "#ff7a1a", ten_pin_town: "#1aa6a0",
